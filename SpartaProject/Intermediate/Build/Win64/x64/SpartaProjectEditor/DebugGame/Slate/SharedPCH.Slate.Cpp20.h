@@ -1,0 +1,3 @@
+// PCH for Runtime/Slate/Public/SlateSharedPCH.h
+#include "C:/SpartaProject/Intermediate/Build/Win64/x64/SpartaProjectEditor/DebugGame/Slate/SharedDefinitions.Slate.Cpp20.h"
+#include "Runtime/Slate/Public/SlateSharedPCH.h"

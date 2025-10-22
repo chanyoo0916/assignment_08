@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\SpartaProject\\Source\\SpartaProject\\SpartaProject.Build.cs",
+		"C:\\SpartaProject\\Source\\SpartaProject.Target.cs",
+		"C:\\SpartaProject\\Source\\SpartaProjectEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

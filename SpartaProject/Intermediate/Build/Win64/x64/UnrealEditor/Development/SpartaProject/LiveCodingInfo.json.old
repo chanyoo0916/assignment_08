@@ -1,0 +1,40 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.SpartaProject.cpp.obj": [
+			"BaseItem.gen.cpp.obj",
+			"BigCoinItem.gen.cpp.obj",
+			"CoinItem.gen.cpp.obj",
+			"HealingItem.gen.cpp.obj",
+			"HealthBarWidget.gen.cpp.obj",
+			"Item.gen.cpp.obj",
+			"ItemInterface.gen.cpp.obj",
+			"MainHUDWidget.gen.cpp.obj",
+			"MineItem.gen.cpp.obj",
+			"SmallCoinItem.gen.cpp.obj",
+			"SpartaCharacter.gen.cpp.obj",
+			"SpartaGameMode.gen.cpp.obj",
+			"SpartaPlayerController.gen.cpp.obj",
+			"SpartaProject.init.gen.cpp.obj",
+			"SpawnVolume.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"BaseItem.cpp.obj",
+			"BigCoinItem.cpp.obj",
+			"CoinItem.cpp.obj",
+			"HealingItem.cpp.obj",
+			"HealthBarWidget.cpp.obj",
+			"Item.cpp.obj",
+			"ItemInterface.cpp.obj",
+			"ItemSpawnRow.cpp.obj",
+			"MainHUDWidget.cpp.obj",
+			"MineItem.cpp.obj",
+			"SmallCoinItem.cpp.obj",
+			"SpartaCharacter.cpp.obj",
+			"SpartaGameMode.cpp.obj",
+			"SpartaPlayerController.cpp.obj",
+			"SpawnVolume.cpp.obj",
+			"UWBP_HealthBar.cpp.obj",
+			"SpartaProject.cpp.obj"
+		]
+	}
+}
